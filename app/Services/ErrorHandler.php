@@ -555,6 +555,10 @@ class ErrorHandler
             } else {
                 echo "<h1>Internal Server Error</h1><p>Reference: {$safeId}</p>";
             }
+            // Twig is unavailable here. Keep this in sync with partials/project-credit.twig.
+            echo '<footer>Domain Monitor by <a href="https://github.com/Hosteroid/domain-monitor"'
+               . ' target="_blank" rel="noopener noreferrer">Hosteroid</a><br>'
+               . '© 2027 Castlegem SRL. All rights reserved.</footer>';
         }
         
         exit;

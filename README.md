@@ -3,10 +3,12 @@
 > A powerful, self-hosted domain expiration monitoring system with multi-channel notifications
 
 [![PHP Version](https://img.shields.io/badge/PHP-8.1%2B-blue.svg)](https://www.php.net/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![License](https://img.shields.io/badge/license-Proprietary-red.svg)](LICENSE)
+[Contribute to the official project](CONTRIBUTING.md)
 
 A modern PHP MVC application for monitoring domain expiration dates and sending notifications through multiple channels (Email, Telegram, Discord, Slack, Mattermost, Pushover, Webhook). Never lose a domain again with automated monitoring and timely alerts.
+
+**Before installing or updating**, review the [proprietary license](LICENSE). Self-hosting for personal or internal business use is free. Keep the Hosteroid credit visible when customizing your installation.
 
 ## ✨ Features
 
@@ -586,17 +588,7 @@ Have an idea? [Submit a feature request](https://github.com/Hosteroid/domain-mon
 
 ## 🤝 Contributing
 
-Contributions are welcome and appreciated! Here's how you can help:
-
-### How to Contribute
-
-1. **Fork the repository**
-2. **Create a feature branch** (`git checkout -b feature/AmazingFeature`)
-3. **Make your changes**
-4. **Test thoroughly**
-5. **Commit your changes** (`git commit -m 'Add some AmazingFeature'`)
-6. **Push to the branch** (`git push origin feature/AmazingFeature`)
-7. **Open a Pull Request**
+We welcome bug reports, translations, documentation and patches for the official project. Open an [issue](https://github.com/Hosteroid/domain-monitor/issues) to discuss a change. Work locally and follow the [submission instructions](CONTRIBUTING.md) to send your patch directly to Hosteroid.
 
 ### Development Guidelines
 
@@ -617,9 +609,13 @@ Contributions are welcome and appreciated! Here's how you can help:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Copyright © 2027 Castlegem SRL, trading as Hosteroid. All rights reserved.
 
-**TL;DR:** Free to use for personal and commercial projects. Attribution appreciated but not required.
+Domain Monitor is proprietary, source-available software. You can self-host and make private modifications for personal or internal business use at no charge. Keep the original copyright notices and the visible Hosteroid credit, including its link to this project.
+
+Redistribution, independent publication, commercial resale, white-label distribution, providing hosted instances to others and reuse of the branding require prior written permission under the [license](LICENSE). See section 12 and the [third-party notices](THIRD_PARTY_NOTICES.txt) for material covered by separate terms.
+
+For commercial licensing and redistribution permissions, contact [support@hosteroid.uk](mailto:support@hosteroid.uk).
 
 ## 📧 Support & Community
 
@@ -656,7 +652,6 @@ This project is proudly created and maintained by **Hosteroid**, a leading provi
 ## 📊 Project Stats
 
 ![GitHub stars](https://img.shields.io/github/stars/Hosteroid/domain-monitor?style=social)
-![GitHub forks](https://img.shields.io/github/forks/Hosteroid/domain-monitor?style=social)
 ![GitHub issues](https://img.shields.io/github/issues/Hosteroid/domain-monitor)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/Hosteroid/domain-monitor)
 

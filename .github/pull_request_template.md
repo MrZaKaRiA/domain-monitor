@@ -1,3 +1,5 @@
+<!-- Use this form for pull requests authorized by Hosteroid. For private patches, follow CONTRIBUTING.md. -->
+
 ## 📝 Description
 <!-- Provide a clear and concise description of your changes -->
 
@@ -50,6 +52,8 @@ Related to #
 ## ✅ Checklist
 <!-- Mark completed items with an 'x' -->
 
+- [ ] I have the right to submit this contribution and expressly accept the contribution terms in section 9 of the Domain Monitor Proprietary Software License, version 1.0.
+- [ ] I have identified any third-party material and preserved the applicable notices and visible Hosteroid credit.
 - [ ] My code follows the project's coding standards (PSR-12)
 - [ ] I have performed a self-review of my code
 - [ ] I have commented my code, particularly in hard-to-understand areas

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### License and attribution
+- Review the [Domain Monitor Proprietary Software License](LICENSE) before upgrading. Personal and internal self-hosting remain free. Earlier grants and [third-party notices](THIRD_PARTY_NOTICES.txt) remain in effect.
+- The application displays a fixed Hosteroid credit and Castlegem SRL copyright notice, including when you customize the site name.
+- The [contribution guide](CONTRIBUTING.md) explains how to submit changes directly to Hosteroid.
+
 ### Upgrade Notes
 - **Webhooks on a Local Network** - Webhook and Mattermost channels that point to a private or local address stop sending; set `WEBHOOK_ALLOW_PRIVATE=true` in `.env` to keep them
 

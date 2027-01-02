@@ -2,7 +2,7 @@
     "name": "hosteroid/domain-monitor",
     "description": "A powerful, self-hosted domain expiration monitoring system with multi-channel notifications",
     "type": "project",
-    "license": "MIT",
+    "license": "proprietary",
     "keywords": ["domain", "monitoring", "whois", "rdap", "notifications", "expiration", "alerts", "telegram", "discord", "slack"],
     "homepage": "https://github.com/Hosteroid/domain-monitor",
     "authors": [

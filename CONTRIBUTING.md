@@ -1,6 +1,6 @@
 # Contributing to Domain Monitor
 
-Thank you for your interest in contributing to Domain Monitor! This document provides guidelines and instructions for contributing.
+We welcome improvements to [Hosteroid’s official Domain Monitor repository](https://github.com/Hosteroid/domain-monitor). Castlegem SRL, trading as Hosteroid, maintains the project. Read the [license](LICENSE) before submitting code, documentation, translations or artwork.
 
 ## 🌟 Ways to Contribute
 
@@ -28,6 +28,8 @@ When reporting a bug, include:
 - Error messages and logs
 - Screenshots if applicable
 
+Keep credentials, personal details, private domain data and restricted source out of public issues. Send sensitive reports privately to [support@hosteroid.uk](mailto:support@hosteroid.uk).
+
 Use our [Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.md).
 
 ## 💡 Suggesting Features
@@ -47,30 +49,34 @@ When suggesting a feature, include:
 
 Use our [Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.md).
 
+## Contribution terms
+
+Under section 9 of the [license](LICENSE), you retain ownership of your original contribution unless you agree otherwise in writing. When you expressly accept the terms and submit your contribution, you grant Castlegem SRL a perpetual, worldwide, irrevocable, royalty-free, non-exclusive, transferable and sublicensable license to use, reproduce, modify, distribute, commercialize and relicense it.
+
+Only submit work you have the right to contribute. Check whether you need your employer’s permission. Identify third-party material, its source and its license. Keep existing author credits and [third-party notices](THIRD_PARTY_NOTICES.txt) intact.
+
+For a patch, include the following statement in your message. For an authorized pull request, use the matching checkbox in the template.
+
+> I have the right to submit this contribution and expressly accept the contribution terms in section 9 of the Domain Monitor Proprietary Software License, version 1.0.
+
+If you need different terms, contact Hosteroid before sending your work. A contribution does not authorize distribution of an independent edition.
+
 ## 🔧 Code Contributions
 
 ### Getting Started
 
-1. **Fork the repository**
+1. Discuss the proposed change in the [official issue tracker](https://github.com/Hosteroid/domain-monitor/issues) or contact Hosteroid privately.
+2. Clone the project and create a local branch.
+
    ```bash
    git clone https://github.com/Hosteroid/domain-monitor.git
    cd domain-monitor
-   ```
-
-2. **Install dependencies**
-   ```bash
+   git switch -c feature/your-feature-name
    composer install
    ```
 
-3. **Set up your development environment**
-   - Copy `env.example.txt` to `.env`
-   - Configure database settings
-   - Run web installer: Visit `http://localhost:8000` (or your local domain)
-
-4. **Create a feature branch**
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
+3. Copy `env.example.txt` to `.env`, configure a development database and run the web installer on your local site.
+4. Keep your changes private until you submit them directly to Hosteroid. Use the private patch process below unless a maintainer has authorized a pull request.
 
 ### Coding Standards
 
@@ -149,6 +155,8 @@ If modifying views:
 - Use consistent spacing and styling
 - Ensure responsive design (mobile-friendly)
 - Test in multiple browsers
+- Keep the credit in `app/Views/partials/project-credit.twig` visible and linked to the official project. Verify it on desktop and mobile with a custom application name.
+- Preserve the original artwork and attribution under sections 5 and 6 of the license.
 - Use semantic HTML
 - Keep JavaScript minimal and vanilla (no frameworks)
 
@@ -192,46 +200,18 @@ git commit -m "update"
 - Be specific and descriptive
 - Reference issues when applicable: "Fix #123: Domain refresh error"
 
-### Pull Request Process
+### Submit changes to Hosteroid
 
-1. **Update documentation** if needed
-   - README.md for new features
-   - CHANGELOG.md for all changes
-   - Inline code comments
+1. Commit only the files needed for your change. Update the documentation and changelog where relevant.
+2. From your local feature branch, create a patch series for the commits you want us to review.
 
-2. **Create Pull Request**
-   - Use a clear title
-   - Describe what changed and why
-   - Link related issues
-   - Add screenshots for UI changes
-
-3. **PR Template**
-   ```markdown
-   ## Description
-   Brief description of changes
-   
-   ## Type of Change
-   - [ ] Bug fix
-   - [ ] New feature
-   - [ ] Breaking change
-   - [ ] Documentation update
-   
-   ## Testing
-   How has this been tested?
-   
-   ## Checklist
-   - [ ] Code follows project style
-   - [ ] Self-review completed
-   - [ ] Comments added for complex code
-   - [ ] Documentation updated
-   - [ ] No new warnings
-   - [ ] Tests pass
+   ```bash
+   git format-patch --stdout origin/main..HEAD > ../domain-monitor.patch
    ```
 
-4. **Respond to feedback**
-   - Address review comments
-   - Make requested changes
-   - Keep the conversation productive
+3. Review the patch. Remove secrets, environment files, private user data and unrelated changes. Send it to [support@hosteroid.uk](mailto:support@hosteroid.uk) with a summary, any related issue, test results and the acceptance statement above.
+4. If a maintainer has authorized a pull request, open it against [Hosteroid/domain-monitor](https://github.com/Hosteroid/domain-monitor) using the [pull request template](.github/pull_request_template.md) and the agreed branch. Confirm the contribution terms and include the same review details.
+5. Follow up through the same channel. Keep changes intended for this project separate from any request for distribution rights.
 
 ## 📝 Documentation
 
@@ -282,11 +262,7 @@ We welcome translations! To add a new language:
 
 ## 🏆 Recognition
 
-Contributors are recognized in:
-
-- CHANGELOG.md for significant contributions
-- README.md contributors section
-- GitHub contributors page
+Significant contributions are acknowledged in the changelog or project history. Tell us how you would like to be credited when you send a private patch.
 
 ## 📞 Getting Help
 

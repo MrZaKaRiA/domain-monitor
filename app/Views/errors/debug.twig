@@ -390,8 +390,8 @@
     <div class="max-w-7xl mx-auto mt-8">
         <div class="text-center text-sm text-gray-500">
             <p>
-                <i class="fas fa-globe text-primary mr-1"></i>
-                Domain Monitor &copy; {{ "now"|date("Y") }} &bull; Development Mode
+                {% include 'partials/project-credit.twig' only %}
+                <span class="block">Development Mode</span>
             </p>
         </div>
     </div>

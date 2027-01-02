@@ -109,6 +109,12 @@ function printCodes() {
         </head><body><h1>2FA Backup Codes</h1><p><strong>Account:</strong> ${userName} (${userEmail})</p><p><strong>Generated:</strong> ${new Date().toLocaleString()}</p>
         <div class="codes">${backupCodesData.map((c,i) => '<div class="code">'+(i+1)+'. '+c+'</div>').join('')}</div></body></html>`);
     printWindow.document.close();
+    const credit = document.querySelector('[data-project-credit]');
+    if (credit) {
+        const footer = printWindow.document.createElement('footer');
+        footer.appendChild(credit.cloneNode(true));
+        printWindow.document.body.appendChild(footer);
+    }
     printWindow.print();
 }
 

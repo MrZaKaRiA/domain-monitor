@@ -1,22 +1,404 @@
-MIT License
+DOMAIN MONITOR PROPRIETARY SOFTWARE LICENSE
+Version 1.0 – January 2027
 
-Copyright (c) 2024 Domain Monitor Contributors
+Copyright (c) 2027 Castlegem SRL, trading as Hosteroid.
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Official website: https://www.hosteroid.uk
+Official repository: https://github.com/Hosteroid/domain-monitor
+Licensing inquiries: support@hosteroid.uk
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. OWNERSHIP AND INTELLECTUAL PROPERTY
 
+Domain Monitor (the "Software") is developed and maintained by
+Castlegem SRL, trading as Hosteroid (the "Licensor").
+
+The Licensor retains all intellectual property rights it owns in
+the Software, including but not limited to its source code,
+application architecture, user interface, original algorithms,
+database structures, documentation, graphical assets, logos,
+icons, branding and subsequent developments.
+
+The Software is licensed, not sold. No ownership rights are
+transferred to the Licensee.
+
+Public availability of the source code does not constitute a
+waiver of intellectual property rights or permission to use the
+Software beyond the rights expressly granted under this License.
+
+
+2. GRANT OF LICENSE
+
+Subject to full compliance with this License, the Licensor
+grants you a limited, non-exclusive, non-transferable,
+non-sublicensable, worldwide, royalty-free license to:
+
+a. Download and install the Software.
+
+b. Self-host and operate the Software for personal use or
+   internal business purposes.
+
+c. Modify and customize the Software exclusively for your
+   own private or internal organizational use.
+
+d. Create reasonable backup and disaster recovery copies.
+
+e. Study the source code and submit proposed improvements
+   directly to the Licensor.
+
+Commercial organizations may use the Software internally
+without payment, provided that all conditions of this License
+are satisfied.
+
+All rights not expressly granted are reserved.
+
+
+3. PROHIBITION OF REDISTRIBUTION AND REPUBLICATION
+
+Without prior explicit written authorization from the Licensor,
+you may not, directly or indirectly:
+
+a. Redistribute, republish, reproduce for distribution, sell,
+   resell, sublicense, rent, lease or otherwise make the
+   Software available to third parties.
+
+b. Publish or maintain an independent public distribution,
+   repository, mirror, fork or derivative edition containing
+   the Software or its protected components.
+
+c. Distribute modified or unmodified versions of the Software
+   through GitHub, GitLab, Bitbucket, package repositories,
+   container registries, websites or any other platform.
+
+d. Distribute the Software as an archive, executable, virtual
+   appliance, Docker image, installation package or bundled
+   component of another product.
+
+e. Establish an alternative public release channel, update
+   server or distribution mechanism for the Software.
+
+f. Publish or distribute an independent version of the
+   Software under a different project name, organization,
+   identity or brand.
+
+These restrictions apply regardless of whether distribution
+is commercial, non-commercial, educational or free of charge,
+subject to Section 12.
+
+
+4. PROHIBITION OF UNAUTHORIZED CODE REUSE
+
+Without prior written authorization from the Licensor, you
+may not:
+
+a. Copy, extract, incorporate or redistribute protected
+   portions of the Software in another software project.
+
+b. Incorporate the Software's protected code into a competing
+   product, derivative application or independent distribution.
+
+c. Republish features, modules, implementations, updates,
+   patches or improvements containing protected portions of
+   the Software as your own work.
+
+d. Use automated tools, artificial intelligence, code
+   generators, translation tools or other mechanisms to
+   reproduce, transform or redistribute protected code in
+   violation of this License.
+
+e. Circumvent these restrictions through changes to variable
+   names, file structures, programming languages, formatting,
+   comments, visual appearance or implementation details.
+
+Modification, refactoring, translation or partial rewriting
+does not independently grant redistribution rights.
+
+This section does not restrict independently developed
+software that does not reproduce protected material.
+
+
+5. MANDATORY COPYRIGHT AND ATTRIBUTION
+
+All installations, copies and permitted modifications of the
+Software must retain the Licensor's original copyright notices,
+ownership information, author acknowledgments and attribution.
+
+The following attribution must remain clearly visible in the
+application's user interface:
+
+    Domain Monitor by Hosteroid
+    Copyright (c) 2027 Castlegem SRL
+
+The Hosteroid attribution must retain a functional hyperlink
+to the official project:
+
+    https://github.com/Hosteroid/domain-monitor
+
+The attribution must remain visible on the authentication
+pages, dashboard, navigation sidebar, installation pages,
+update pages and other locations where the original Software
+displays ownership information.
+
+You may not:
+
+a. Remove, replace, conceal, obscure or alter the original
+   copyright and ownership information.
+
+b. Redirect attribution hyperlinks to another repository,
+   website, organization or individual.
+
+c. Hide attribution through CSS, JavaScript, configuration
+   settings, template modifications or other mechanisms.
+
+d. Replace the Licensor's authorship information with your
+   own name, company name or organizational identity.
+
+e. Claim original authorship or ownership of the Software.
+
+f. Remove copyright notices from source code, documentation,
+   templates or other protected materials.
+
+If a permitted private modification changes the interface
+layout, equivalent attribution must remain equally prominent.
+
+Additional acknowledgments for legitimate private modifications
+may be included separately, provided they do not replace,
+diminish or misrepresent the original attribution.
+
+
+6. LOGOS, BRANDING AND TRADEMARKS
+
+The Domain Monitor logo, Hosteroid logo, favicons, graphical
+identities, original artwork and other proprietary branding
+materials are reserved by the Licensor to the extent of its
+ownership and applicable rights.
+
+This includes, without limitation:
+
+    public/assets/logo.svg
+    public/assets/favicon.ico
+
+Permission to display these materials is granted exclusively
+as part of an authorized installation of the Software.
+
+Without prior written authorization, you may not:
+
+a. Extract or reuse the Licensor's branding in another
+   application, repository, product or service.
+
+b. Publish an independent distribution using the Domain
+   Monitor or Hosteroid visual identity.
+
+c. Modify the Licensor's artwork to create branding for a
+   competing or derivative product.
+
+d. Represent another product, repository or service as an
+   official, endorsed, sponsored or affiliated version of
+   Domain Monitor.
+
+e. Use the Licensor's branding for unauthorized promotional,
+   commercial or marketing purposes.
+
+No general trademark or branding license is granted.
+
+Accurate factual references and uses permitted by applicable
+law remain unaffected.
+
+
+7. COMMERCIAL SERVICES AND WHITE-LABEL RESTRICTIONS
+
+Without a separate written commercial agreement with the
+Licensor, you may not:
+
+a. Offer the Software as Software as a Service (SaaS).
+
+b. Provide hosted or managed Domain Monitor instances to
+   third-party customers as a service.
+
+c. Resell access to the Software.
+
+d. Offer white-label or rebranded versions of the Software.
+
+e. Bundle the Software into another commercial product or
+   service offered to third parties.
+
+f. Commercially distribute modifications, extensions or
+   derivative versions containing protected Software code.
+
+Internal business use remains permitted under Section 2.
+
+
+8. PRIVATE MODIFICATIONS
+
+Private modifications are permitted exclusively for the
+Licensee's own personal or internal organizational use.
+
+Such modifications must remain private and must comply with
+all attribution, branding and copyright requirements.
+
+Private copies may be accessible to employees and authorized
+contractors acting solely on behalf of the Licensee, provided
+they are bound by appropriate confidentiality and use
+restrictions.
+
+The Licensee remains responsible for ensuring compliance by
+all persons granted access.
+
+Private modifications do not create any right to publish,
+redistribute or commercially exploit the original Software
+or protected portions thereof.
+
+
+9. CONTRIBUTIONS
+
+The Licensor welcomes bug fixes, improvements, translations,
+documentation and feature contributions to the official
+Domain Monitor project.
+
+Contributions must be submitted through a channel authorized
+by the Licensor for inclusion in the official project.
+
+The official repository is:
+
+    https://github.com/Hosteroid/domain-monitor
+
+Contributors must have the necessary rights to submit their
+contributions.
+
+By expressly accepting these contribution terms and submitting
+a contribution for inclusion in the Software, the contributor
+grants the Licensor a perpetual, worldwide, irrevocable,
+royalty-free, non-exclusive, transferable and sublicensable
+license to use, reproduce, modify, distribute, commercialize
+and relicense that contribution.
+
+Contributors retain ownership of their original contributions
+unless otherwise agreed in writing.
+
+Submitting a contribution does not authorize the contributor
+to distribute an independent edition of the Software.
+
+
+10. TERMINATION
+
+Any material breach of this License automatically terminates
+the permissions granted under this License, to the extent
+permitted by applicable law.
+
+Upon termination, the Licensee must:
+
+a. Immediately cease all unauthorized use and distribution.
+
+b. Remove unauthorized public copies and distributions
+   under the Licensee's control.
+
+c. Delete copies for which the Licensee no longer has a
+   lawful right of possession or use.
+
+d. Cease unauthorized use of the Licensor's branding and
+   intellectual property.
+
+Reinstatement requires written authorization from the Licensor.
+
+Termination does not affect independently existing legal rights
+or remedies available to the Licensor.
+
+
+11. ENFORCEMENT
+
+The Licensor reserves the right to enforce its intellectual
+property and contractual rights through all lawful means,
+including:
+
+a. Requests for removal of infringing content.
+
+b. Copyright and trademark infringement complaints.
+
+c. Requests to hosting providers and distribution platforms.
+
+d. Injunctive relief and other appropriate legal remedies.
+
+e. Recovery of damages, costs and expenses where permitted
+   by applicable law.
+
+Failure to enforce any provision on one occasion does not
+constitute a waiver of future enforcement rights.
+
+
+12. SCOPE AND THIRD-PARTY RIGHTS
+
+This License applies to material that the Licensor owns or
+is authorized to license under these terms.
+
+Third-party components remain subject to their respective
+applicable licenses.
+
+Nothing in this License restricts rights independently
+granted under applicable law, separate agreements, existing
+licenses or binding platform terms.
+
+Nothing in this License limits statutory rights that cannot
+lawfully be excluded or restricted.
+
+
+13. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT
+WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, ACCURACY, AVAILABILITY, SECURITY AND
+NON-INFRINGEMENT.
+
+THE LICENSOR DOES NOT GUARANTEE THAT THE SOFTWARE WILL BE
+ERROR-FREE, UNINTERRUPTED OR SUITABLE FOR ANY PARTICULAR USE.
+
+
+14. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE
+LICENSOR SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES,
+INCLUDING LOSS OF DATA, REVENUE, PROFITS, BUSINESS
+OPPORTUNITIES, DOMAIN NAMES OR SERVICE AVAILABILITY ARISING
+FROM THE USE OR INABILITY TO USE THE SOFTWARE.
+
+
+15. GOVERNING LAW
+
+This License shall be governed by the laws of Romania,
+subject to applicable mandatory legal protections.
+
+To the extent legally permitted, disputes arising from this
+License shall be submitted to the competent courts of
+Bucharest, Romania.
+
+
+16. SEVERABILITY
+
+If any provision of this License is determined to be invalid
+or unenforceable, the remaining provisions shall continue
+in full force and effect.
+
+
+17. RESERVATION OF RIGHTS
+
+The Licensor reserves all rights not expressly granted under
+this License.
+
+Any additional rights, redistribution permissions, commercial
+licenses, branding permissions or exceptions must be obtained
+through a separate written agreement with the Licensor.
+
+Licensing and authorization requests:
+
+    Castlegem SRL
+    Trading as Hosteroid
+    https://www.hosteroid.uk
+    support@hosteroid.uk
+
+
+Copyright (c) 2027 Castlegem SRL.
+All rights reserved.
+
+END OF LICENSE

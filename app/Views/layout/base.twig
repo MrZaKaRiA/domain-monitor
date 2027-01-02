@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="description" content="Domain Monitor - Track and monitor your domain expiration dates">
-    <meta name="author" content="Domain Monitor">
+    <meta name="author" content="Hosteroid (Castlegem SRL)">
     <meta name="robots" content="noindex, nofollow">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     
@@ -163,6 +163,10 @@
             {# Page Content #}
             {% block content %}{% endblock %}
         </div>
+        {# Keep the project credit visible when the sidebar is collapsed. #}
+        <footer class="px-6 pb-6 text-center text-gray-600 dark:text-slate-400 min-[769px]:hidden">
+            {% include 'partials/project-credit.twig' only %}
+        </footer>
     </main>
     
     {# Global Scripts #}
